@@ -6,7 +6,7 @@ const CONFIG = {
   established: "Head office: Port Harcourt, Rivers State",
   phone: ["0703 807 5536"],
   whatsapp: "2347038075536",            // country code + number, no + or spaces
-  email: "Odinachiconstructioncompany@gmail.com",
+  email: "Odinachiconsult@gmail.com",
   address: "Port Harcourt, Rivers State, Nigeria",
   supervisedBy: "Supervised by our CEO, Edwin Odinakachi Unegbu",
   hero: {
